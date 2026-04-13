@@ -1,0 +1,9 @@
+# Install all of these via Arduino IDE → Tools → Manage Libraries
+#
+# Name (exact search term)          Author
+# ─────────────────────────────────────────────────────
+DHT sensor library                 # Adafruit
+Adafruit Unified Sensor            # Adafruit
+ThingSpeak                         # MathWorks
+ArduinoJson                        # Benoit Blanchon
+# PubSubClient                     # Nick O'Leary — only needed if switching to MQTT
